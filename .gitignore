@@ -1,0 +1,18 @@
+# CSV exports and seed files
+*.csv
+seeds.txt
+
+# Large/local data and notes
+1addresses.txt
+addresses.txt
+blf.dat
+*.blf
+*.tsv
+brainflayer/
+hashes.hex
+notes.md
+quotes.txt
+
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
