@@ -80,15 +80,15 @@ john --wordlist=quotes.txt --rules --stdout | ./brainflayer/brainflayer -b blf.d
 
 ## Donations
 
-If you find this project useful, you can support its development with Bitcoin:
+If you find this project useful, you can support its development with Bitcoin.
 
-```text
-YOUR_BITCOIN_ADDRESS_HERE
+```
+bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d
 ```
 
 Scan or tap:
 
-![Bitcoin donation QR code](.github/qrcode.png)
+![Bitcoin donation QR code](bc1q6jskxdgjevhs407gw0th2k3tkzg092hsymu72d.png)
 
 ## Disclaimer
 
